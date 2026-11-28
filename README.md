@@ -39,7 +39,7 @@ FastAPI Backend
 ### 1. Backend Setup
 
 ```bash
-cd infrapulse-ai/backend
+cd backend
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
@@ -64,7 +64,7 @@ uvicorn app.main:app --reload --port 8000
 ### 2. Frontend Setup
 
 ```bash
-cd infrapulse-ai/frontend
+cd frontend
 cp .env.example .env
 npm install
 npm run dev
@@ -80,7 +80,7 @@ Open `http://localhost:5173` in your browser.
 
 1. Generate the sample PDFs:
    ```bash
-   cd infrapulse-ai/sample_documents
+   cd sample_documents
    python generate_samples.py
    ```
 2. In the UI, go to **Projects** and create a project named `NH-XYZ Highway Expansion` (Location: `Northern Corridor`, Budget: `48500000`).
